@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Untuk Meisya 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+height:100vh;
+overflow:hidden;
+
+background:
+linear-gradient(
+135deg,
+#ffdde7,
+#ffd4ef,
+#ffe8f4
+);
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.hearts{
+
+position:fixed;
+width:100%;
+height:100%;
+
+}
+
+.heart{
+
+position:absolute;
+
+font-size:25px;
+
+animation:
+float 8s linear infinite;
+
+opacity:.5;
+
+}
+
+@keyframes float{
+
+0%{
+transform:
+translateY(100vh)
+rotate(0);
+}
+
+100%{
+transform:
+translateY(-150px)
+rotate(360deg);
+}
+
+}
+
+.card{
+
+width:90%;
+max-width:720px;
+
+padding:40px;
+
+border-radius:30px;
+
+backdrop-filter:blur(20px);
+
+background:
+rgba(255,255,255,.35);
+
+box-shadow:
+
+0 15px 50px rgba(255,70,120,.2);
+
+text-align:center;
+
+position:relative;
+
+}
+
+.slide{
+display:none;
+animation:fade .8s;
+}
+
+.active{
+display:block;
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:
+translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+}
+
+.title{
+
+font-family:'Pacifico';
+
+font-size:40px;
+
+color:#ff4f9b;
+
+margin-bottom:20px;
+
+}
+
+.text{
+
+font-size:17px;
+
+line-height:1.9;
+
+color:#444;
+
+margin-bottom:25px;
+
+}
+
+button{
+
+padding:14px 30px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+margin:10px;
+
+font-size:16px;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+}
+
+.main{
+
+background:
+linear-gradient(
+45deg,
+#ff4f9b,
+#ff80bf
+);
+
+color:white;
+
+}
+
+.alt{
+
+background:#aaa;
+color:white;
+
+position:absolute;
+
+}
+
+.small{
+
+font-size:14px;
+opacity:.8;
+
+}
+
+.finish{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="card">
+
+<!-- 1 -->
+<div class="slide active" id="s1">
+
+<div class="title">
+Hii Meisya 🌷
+</div>
+
+<div class="text">
+
+Selamat datang yaa ✨
+
+<br><br>
+
+Ada sesuatu kecil di sini yang pengen gua sampaikan 💌
+
+Siap nggak buka isinya? 👀
+
+</div>
+
+<button class="main"
+onclick="next(2)">
+Siap 😎
+</button>
+
+<button
+class="alt"
+id="lari"
+style="left:55%;top:82%;"
+>
+Nggak 🙈
+</button>
+
+</div>
+
+
+<!-- 2 -->
+<div class="slide" id="s2">
+
+<div class="title">
+Sebelumnyaa 😭
+</div>
+
+<div class="text">
+
+gua ngerasa ini mungkin agak alay 😭
+
+karena jujur ini pengalaman pertama guaa bikin beginian 🫠
+
+jadi harap dimaklumin yaaak ✨
+
+kalau ternyata beda dari yang lain 🙏
+
+yang penting niatnya baik 🧸
+
+</div>
+
+<button
+class="main"
+onclick="next(3)">
+Next ➜
+</button>
+
+</div>
+
+
+<!-- 3 -->
+<div class="slide" id="s3">
+
+<div class="title">
+Ada yang mau gua bilang 💭
+</div>
+
+<div class="text">
+
+sebelumnya gua minta maaf ya kalau selama ini lu pernah ngerasa nggak nyaman karena gua sering chat 😔
+
+<br><br>
+
+jujur ini pengalaman pertama buat gua jadi kadang kepikiran sendiri...
+
+"jangan-jangan dia nggak nyaman"
+
+atau
+
+"jangan-jangan dia udah ada yang nemenin"
+
+😶
+
+<br><br>
+
+jadi daripada nebak-nebak terus,
+
+gua pilih buat jujur aja.
+
+gua bukan mau nembak.
+
+gua cuma pengen nanya...
+
+kalau lu berkenan,
+
+boleh nggak gua kenal dan deket lebih baik lagi sama lu? 🌸
+
+<br><br>
+
+dan apapun jawabannya...
+
+kita tetap berteman ya 🤝✨
+
+</div>
+
+<button
+class="main"
+onclick="buka()">
+
+Boleh 🌷
+
+</button>
+
+<button
+onclick="alert('Makasih ya udah baca semuanya 💖')">
+
+Nggak Bisa 🙏
+
+</button>
+
+</div>
+
+
+<!-- 4 -->
+
+<div class="slide" id="s4">
+
+<div class="title">
+Udah selesai? 👀
+</div>
+
+<div class="text">
+
+Kalau udah isi baru lanjut yaa 😆
+
+</div>
+
+<button
+class="main"
+onclick="next(5)">
+
+Iyaa ✨
+
+</button>
+
+<button
+onclick="next(3)">
+
+Belum 😭
+
+</button>
+
+</div>
+
+
+<!-- 5 -->
+
+<div class="slide" id="s5">
+
+<div class="finish">
+🌸
+</div>
+
+<div class="title">
+Terima Kasih ✨
+</div>
+
+<div class="text">
+
+udah mau ngeluangin waktu buat baca dan isi 💖
+
+aku harap semuanya tetap baik-baik aja.
+
+semangat di departemennya ya 🌷
+
+see you 👋
+
+<br><br>
+
+— dewo
+
+</div>
+
+<button
+class="main"
+onclick="keluar()">
+
+Finish 💌
+
+</button>
+
+<p class="small">
+
+(pencet finish buat keluar)
+
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function next(n){
+
+document
+.querySelectorAll(".slide")
+.forEach(
+x=>x.classList.remove("active")
+);
+
+document
+.getElementById("s"+n)
+.classList.add("active");
+
+}
+
+document
+.getElementById("lari")
+.addEventListener(
+"mouseover",
+function(){
+
+this.style.left=
+Math.random()*300+"px";
+
+this.style.top=
+Math.random()*250+"px";
+
+}
+);
+
+function buka(){
+
+window.open(
+"https://ngl.link/dewo90582",
+"_blank"
+);
+
+next(4);
+
+}
+
+function keluar(){
+
+window.close();
+
+location.href="about:blank";
+
+}
+
+const hearts=
+document.getElementById("hearts");
+
+for(let i=0;i<25;i++){
+
+const h=
+document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML=
+["💖","🌸","✨","🩷","💌","🧸"][Math.floor(Math.random()*6)];
+
+h.style.left=
+Math.random()*100+"%";
+
+h.style.animationDuration=
+(5+Math.random()*6)+"s";
+
+hearts.appendChild(h);
+
+}
+
+</script>
+
+</body>
+
+</html>
